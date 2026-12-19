@@ -97,6 +97,73 @@ I'm a Computer Science student at the Institute of Space Technology (IST), Islam
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![ModelSim](https://img.shields.io/badge/ModelSim-0077B5?style=for-the-badge&logoColor=white)
+
+## 🚀 Featured Projects
+
+### 🎉 EventEase – Event Planning Application
+**Java | Android Development | AI / Machine Learning**
+
+An event planning application designed to help users organize events, manage guests, track budgets, and get AI-powered event plan recommendations.
+
+🔗 [View Project](https://github.com/mariasaleem51/Event-Ease-App-Development)
+
+---
+
+### 💎 Aura Jewellery
+**HTML | CSS | Web Development**
+
+A jewellery website project focused on creating an attractive and user-friendly shopping interface.
+
+🔗 [View Project](https://github.com/mariasaleem51/aura_jewellery)
+
+---
+
+### 🏥 Hospital Management System
+**HTML | CSS | MongoDB**
+
+A hospital management project designed to manage hospital-related information through a web-based interface.
+
+🔗 [View Project](https://github.com/mariasaleem51/Hospital-Management-System)
+
+---
+
+### ⌚ Luxury Watch Store
+**HTML | CSS | MongoDB**
+
+A luxury watch store website featuring a product-focused interface and database connectivity.
+
+🔗 [View Project](https://github.com/mariasaleem51/Luxury-watch-store)
+
+---
+
+### 🎮 Number Guessing App
+**Java | Android Development**
+
+An interactive number guessing application developed as an Android project.
+
+🔗 [View Project](https://github.com/mariasaleem51/NumberGuessingAppTFLite)
+
+---
+
+### 🏨 Hotel Reservation Management System
+**HTML | CSS | JavaScript**
+
+A hotel reservation project designed to provide a web-based hotel booking and reservation interface.
+
+🔗 [View Project](https://github.com/mariasaleem51/hotel-reservation-management-system)
+
+---
+
+<div align="center">
+
+<h3>✨ Created with Passion by Maria Saleem</h3>
+
+<p>Maria Saleem | BS Computer Science | KICSIT, Kahuta</p>
+
+<p>💙 Learn • Build • Innovate • Grow</p>
+
+</div>
+
 ### ⚒️ Core Capabilities
 
 * **Web Development:** Responsive Web Applications, Frontend Integration (React, HTML5, CSS3), UI/UX Implementation & REST API Integration
