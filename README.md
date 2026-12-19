@@ -50,7 +50,7 @@ professional_motto: "Learn, Build, Innovate, and Grow."
 I'm a Computer Science student at the Institute of Space Technology (IST), Islamabad. I have a strong interest in Web and Mobile Application Development and am actively working on building applications in these domains, alongside managing part-time technical operations, bidding, and client communications.
 
 <br>
-## 📊 GitHub Stats
+<h2 align="center">📊 GitHub Stats</h2>
 
 <div align="center">
 
