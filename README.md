@@ -11,7 +11,7 @@
   <a href="mailto:mariasaleem615@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<h2 align="center"><b>👋 About Me 👩‍💻</b></h2>
+<h2 align="center"><b> About Me 👩‍💻</b></h2>
 
 * 🎓 **BSCS Undergraduate** at Institute of Space Technology (IST), Islamabad
 * 💻 **Web & Mobile App developer** 
