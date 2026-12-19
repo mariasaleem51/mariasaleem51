@@ -1,8 +1,10 @@
-<h1 align="center">Hi there, I'm Maria Saleem 👋</h1>
+ <div align="center">
 
-<p align="center">
-  <b>BSCS UnderGraduate | Web & Mobile Developer | AI</b>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=9B59B6&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B%2C+I'm+maria+saleem;BSCS+Undergraduate+%7C+KICSIT;Web+Developer+%7C+Software+Developer;Exploring+AI+%26+Machine+Learning" alt="Typing SVG" />
+
+</div>
+
+
 
 <p align="center">
   <a href="https://github.com/mariasaleem51"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
