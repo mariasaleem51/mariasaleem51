@@ -54,9 +54,9 @@ I'm a Computer Science student at the Institute of Space Technology (IST), Islam
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=mariasaleem51&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=mariasaleem51&show_icons=true&theme=tokyonight&hide_border=false&cache_seconds=86400"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariasaleem51&layout=compact&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariasaleem51&layout=compact&theme=tokyonight&hide_border=false"/>
 
 <br/><br/>
 
