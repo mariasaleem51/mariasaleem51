@@ -97,60 +97,67 @@ I'm a Computer Science student at the Institute of Space Technology (IST), Islam
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![ModelSim](https://img.shields.io/badge/ModelSim-0077B5?style=for-the-badge&logoColor=white)
-
-## 🚀 Featured Projects
-
-### 🎉 EventEase – Event Planning Application
-**Java | Android Development | AI / Machine Learning**
-
-An event planning application designed to help users organize events, manage guests, track budgets, and get AI-powered event plan recommendations.
-
-🔗 [View Project](https://github.com/mariasaleem51/Event-Ease-App-Development)
+<h2 align="left">🚀 Featured Projects</h2>
 
 ---
 
-### 💎 Aura Jewellery
-**HTML | CSS | Web Development**
+<h3>🎉 EventEase – Event Planning Application</h3>
 
-A jewellery website project focused on creating an attractive and user-friendly shopping interface.
+<strong>Technologies:</strong> Java | Android Studio | AI | Machine Learning
 
-🔗 [View Project](https://github.com/mariasaleem51/aura_jewellery)
+An AI-powered event planning application that helps users organize events, manage guests, track budgets, and receive personalized event plan recommendations.
 
----
-
-### 🏥 Hospital Management System
-**HTML | CSS | MongoDB**
-
-A hospital management project designed to manage hospital-related information through a web-based interface.
-
-🔗 [View Project](https://github.com/mariasaleem51/Hospital-Management-System)
+🔗 <a href="https://github.com/mariasaleem51/Event-Ease-App-Development">View Project</a>
 
 ---
 
-### ⌚ Luxury Watch Store
-**HTML | CSS | MongoDB**
+<h3>💎 Aura Jewellery</h3>
 
-A luxury watch store website featuring a product-focused interface and database connectivity.
+<strong>Technologies:</strong> HTML | CSS | MongoDB
 
-🔗 [View Project](https://github.com/mariasaleem51/Luxury-watch-store)
+A jewellery website featuring an attractive shopping interface with database connectivity.
 
----
-
-### 🎮 Number Guessing App
-**Java | Android Development**
-
-An interactive number guessing application developed as an Android project.
-
-🔗 [View Project](https://github.com/mariasaleem51/NumberGuessingAppTFLite)
+🔗 <a href="https://github.com/mariasaleem51/aura_jewellery">View Project</a>
 
 ---
 
-### 🏨 Hotel Reservation Management System
-**HTML | CSS | JavaScript**
+<h3>🏥 Hospital Management System</h3>
 
-A hotel reservation project designed to provide a web-based hotel booking and reservation interface.
+<strong>Technologies:</strong> HTML | CSS | MongoDB
 
-🔗 [View Project](https://github.com/mariasaleem51/hotel-reservation-management-system)
+A web-based hospital management project designed to manage hospital-related information.
+
+🔗 <a href="https://github.com/mariasaleem51/Hospital-Management-System">View Project</a>
+
+---
+
+<h3>⌚ Luxury Watch Store</h3>
+
+<strong>Technologies:</strong> HTML | CSS | MongoDB
+
+A luxury watch store website with a product-focused interface and database connectivity.
+
+🔗 <a href="https://github.com/mariasaleem51/Luxury-watch-store">View Project</a>
+
+---
+
+<h3>🎮 Number Guessing App</h3>
+
+<strong>Technologies:</strong> Java | Android Studio
+
+An interactive Android application where users try to guess a randomly generated number.
+
+🔗 <a href="https://github.com/mariasaleem51/NumberGuessingAppTFLite">View Project</a>
+
+---
+
+<h3>🏨 Hotel Reservation Management System</h3>
+
+<strong>Technologies:</strong> HTML | CSS | JavaScript
+
+A web-based hotel reservation project designed to provide a simple booking interface.
+
+🔗 <a href="https://github.com/mariasaleem51/hotel-reservation-management-system">View Project</a>
 
 ---
 
@@ -158,15 +165,11 @@ A hotel reservation project designed to provide a web-based hotel booking and re
 
 <h3>✨ Created with Passion by Maria Saleem</h3>
 
-<p>Maria Saleem | BS Computer Science | KICSIT, Kahuta</p>
+BS Computer Science | KICSIT, Kahuta
 
-<p>💙 Learn • Build • Innovate • Grow</p>
+💙 Learn • Build • Innovate • Grow
 
 </div>
 
-### ⚒️ Core Capabilities
 
-* **Web Development:** Responsive Web Applications, Frontend Integration (React, HTML5, CSS3), UI/UX Implementation & REST API Integration
-* **App Development:** Native Android App UI Design & Feature Implementation (Android Studio)
-  
-✨Thanks for visiting my profile!
+
