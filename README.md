@@ -150,7 +150,7 @@ A luxury watch store website with a product-focused interface and database conne
 
 ---
 
-<h3>🎮 Number Guessing App</h3>
+<h3>🎮 Number Guessing App TFLite</h3>
 
 <strong>Technologies:</strong> Java | Android Studio
 
