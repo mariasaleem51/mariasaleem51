@@ -47,13 +47,22 @@ goal:
 
 professional_motto: "Learn, Build, Innovate, and Grow."
 ```
-
-I'm a BSCS undergraduate passionate about software and web development. I enjoy building practical projects, exploring AI and machine learning, and improving my programming skills. I use GitHub to showcase my projects and document my development journey.
+I'm a Computer Science student at the Institute of Space Technology (IST), Islamabad. I have a strong interest in Web and Mobile Application Development and am actively working on building applications in these domains, alongside managing part-time technical operations, bidding, and client communications.
 
 <br>
+## 📊 GitHub Stats
 
+<div align="center">
 
-I'm a Computer Science student at the Institute of Space Technology (IST), Islamabad. I have a strong interest in Web and Mobile Application Development and am actively working on building applications in these domains, alongside managing part-time technical operations, bidding, and client communications.
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=mariasaleem51&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariasaleem51&layout=compact&theme=tokyonight"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=mariasaleem51&theme=tokyonight&hide_border=false" alt="GitHub Streak"/>
+
+</div>
 
 ### 🛠️ Tech Stack
 
