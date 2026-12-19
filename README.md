@@ -11,14 +11,49 @@
   <a href="mailto:mariasaleem615@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<h2 align="center"><b> About Me 👩‍💻</b></h2>
+## 👩‍💻 About Me
+```yaml
+name: Maria Saleem
 
-* 🎓 **BSCS Undergraduate** at Institute of Space Technology (IST), Islamabad
-* 💻 **Web & Mobile App developer** 
-* 🤖 **Specialist in Custom AI Workflows** (Claude Code CLI, MCP, VS Code)
-* 🗄️ **Interested in Software Testing**, API Verification & Database Management
-* 🌱 **Currently improving my automation** & development skills
-* 🚩 **I use GitHub to build**, manage, and showcase my projects
+education:
+  degree: BS Computer Science
+  institute: KICSIT, Kahuta
+
+interests:
+  - Web Development
+  - Software Engineering
+  - Artificial Intelligence (AI)
+  - Machine Learning (ML)
+  - Database Design & Development
+  - Android App Development
+  - UI/UX Design
+  - Problem Solving
+
+technical_focus:
+  - Building Responsive Web Applications
+  - Developing User-Friendly Software
+  - Exploring AI-Powered Solutions
+  - Designing and Managing Databases
+  - Learning Modern Development Technologies
+
+currently:
+  - Learning New Technologies
+  - Building Practical Projects
+  - Improving Programming Skills
+  - Exploring AI and Machine Learning
+
+goal:
+  - Developing Innovative and Practical Applications
+  - Creating User-Friendly Digital Solutions
+  - Becoming a Skilled Software Developer
+
+professional_motto: "Learn, Build, Innovate, and Grow."
+```
+
+I'm a BSCS undergraduate passionate about software and web development. I enjoy building practical projects, exploring AI and machine learning, and improving my programming skills. I use GitHub to showcase my projects and document my development journey.
+
+<br>
+
 
 I'm a Computer Science student at the Institute of Space Technology (IST), Islamabad. I have a strong interest in Web and Mobile Application Development and am actively working on building applications in these domains, alongside managing part-time technical operations, bidding, and client communications.
 
