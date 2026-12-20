@@ -4,16 +4,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=20C997&center=true&vCenter=true&width=850&lines=Hello%2C+I'm+Maria+Saleem+%F0%9F%91%8B;BS+Computer+Science+Undergraduate;Aspiring+Software+Engineer;Web+%26+Application+Developer;Exploring+Artificial+Intelligence+%26+ML;Building+Ideas+Into+Digital+Solutions" alt="Typing SVG" />
 
 <br/>
-
-<img src="https://img.shields.io/badge/BSCS-Undergraduate-20C997?style=for-the-badge&logo=academia&logoColor=white" />
-<img src="https://img.shields.io/badge/KICSIT-Pakistan-6C63FF?style=for-the-badge&logo=google-scholar&logoColor=white" />
-<img src="https://img.shields.io/badge/Open_to_Learning-00B4D8?style=for-the-badge&logo=bookstack&logoColor=white" />
-
-<br/><br/>
-
 **Passionate about developing creative, user-friendly and impactful software solutions.**
-
-<br/>
 </div>
 
 
