@@ -62,19 +62,25 @@ professional_motto: "Learn, Build, Innovate, and Grow."
 I'm a Computer Science student at the Institute of Space Technology (IST), Islamabad. I have a strong interest in Web and Mobile Application Development and am actively working on building applications in these domains, alongside managing part-time technical operations, bidding, and client communications.
 
 <br>
-<h2 align="center">📊 GitHub Stats</h2>
+```html
+<br/>
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=mariasaleem51&show_icons=true&theme=tokyonight&hide_border=false&cache_seconds=86400"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariasaleem51&layout=compact&theme=tokyonight&hide_border=false"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=20C997&center=true&vCenter=true&width=600&lines=My+GitHub+Statistics+%F0%9F%93%8A;Coding+Progress+%26+Activity;Always+Learning%2C+Always+Building" alt="GitHub Stats Heading"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=mariasaleem51&theme=tokyonight&hide_border=false" alt="GitHub Streak"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=mariasaleem51&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariasaleem51&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=mariasaleem51&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
+```
 
 ## 🛠️ Tech Stack
 
