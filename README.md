@@ -61,9 +61,6 @@ professional_motto: "Learn, Build, Innovate, and Grow."
 ```
 I'm a Computer Science student at the Institute of Space Technology (IST), Islamabad. I have a strong interest in Web and Mobile Application Development and am actively working on building applications in these domains, alongside managing part-time technical operations, bidding, and client communications.
 
-<br>
-```html
-<br/>
 
 <div align="center">
 
@@ -80,7 +77,6 @@ I'm a Computer Science student at the Institute of Space Technology (IST), Islam
 <img src="https://streak-stats.demolab.com?user=mariasaleem51&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
-```
 
 ## 🛠️ Tech Stack
 
