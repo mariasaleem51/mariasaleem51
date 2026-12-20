@@ -1,4 +1,4 @@
-```html
+
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=20C997&center=true&vCenter=true&width=850&lines=Hello%2C+I'm+Maria+Saleem+%F0%9F%91%8B;BS+Computer+Science+Undergraduate;Aspiring+Software+Engineer;Web+%26+Application+Developer;Exploring+Artificial+Intelligence+%26+ML;Building+Ideas+Into+Digital+Solutions" alt="Typing SVG" />
@@ -23,7 +23,7 @@
 <img src="https://img.shields.io/badge/Machine_Learning-00B4D8?style=flat-square&logo=tensorflow&logoColor=white" />
 
 </div>
-```
+
 
 <p align="center">
   <a href="https://github.com/mariasaleem51">
