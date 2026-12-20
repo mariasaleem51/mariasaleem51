@@ -14,14 +14,6 @@
 **Passionate about developing creative, user-friendly and impactful software solutions.**
 
 <br/>
-
-<a href="https://github.com/mariasaleem51">
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-</a>
-<img src="https://img.shields.io/badge/Web_Development-20C997?style=flat-square&logo=googlechrome&logoColor=white" />
-<img src="https://img.shields.io/badge/Artificial_Intelligence-6C63FF?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Machine_Learning-00B4D8?style=flat-square&logo=tensorflow&logoColor=white" />
-
 </div>
 
 
